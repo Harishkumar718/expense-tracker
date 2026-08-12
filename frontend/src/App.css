@@ -59,23 +59,33 @@ body {
     margin-bottom: 20px;
 }
 
-.login-form input {
+.login-form input,
+.register-form input,
+.form-group input,
+.edit-form input {
     width: 100%;
     box-sizing: border-box;
     padding: 12px;
     margin-bottom: 12px;
-    border: 1px solid #ccc;
+    border: 1px solid #cbd5e1;
     border-radius: 6px;
     font-size: 15px;
+    background-color: #fff;
+    color: #111827;
 }
 
-.login-form input:focus {
+.login-form input:focus,
+.register-form input:focus,
+.form-group input:focus,
+.edit-form input:focus {
     outline: none;
     border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.12);
 }
 
 .login-button,
-.logout-button {
+.logout-button,
+.register-button {
     width: 100%;
     padding: 12px;
     border: none;
@@ -188,59 +198,94 @@ body {
     background-color: #15803d;
 }
 
-
 .expense-list h2 {
     text-align: center;
     margin-top: 0;
     margin-bottom: 25px;
 }
 
-.expense-grid {
+.summary-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 18px;
+    gap: 20px;
+}
+
+.summary-card {
+    background-color: var(--card-surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 22px;
+    min-height: 120px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    color: var(--text);
+}
+
+.summary-card h2 {
+    margin: 0 0 8px;
+    color: var(--text-h);
+    font-size: 16px;
+}
+
+.summary-card p {
+    margin: 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--text-h);
+}
+
+.total-expenses p,
+.expense-count p {
+    color: var(--text-h);
 }
 
 .expense-card {
     padding: 20px;
-    border: 1px solid #e5e7eb;
+    border: 1px solid var(--border);
     border-radius: 10px;
     background-color: var(--card-surface);
+    color: var(--text);
 }
 
-.expense-card h3 {
-    margin-top: 0;
-    margin-bottom: 15px;
-}
-
-.expense-card p {
-    margin: 8px 0;
-}
-
-/* Defensive fallbacks to preserve contrast on devices that force color changes */
-.app,
-.expense-form-section,
-.expense-list-section,
-.expense-card,
-input,
 button,
 textarea {
     forced-color-adjust: none;
 }
 
-/* Ensure input text uses our theme color across browsers */
+/* Ensure inputs keep readable text and placeholder contrast */
 input,
 textarea {
-    -webkit-text-fill-color: var(--text);
-    color: var(--text);
-    background-color: var(--card-bg);
-    border: 1px solid var(--border);
+    -webkit-text-fill-color: #111827;
+    color: #111827;
+    background-color: #fff;
 }
 
-/* Buttons may be inverted by some engines; keep their text readable */
+input::placeholder,
+textarea::placeholder {
+    color: #6b7280;
+    opacity: 1;
+}
+
+/* Buttons should keep their explicit text color values */
 button {
-    -webkit-text-fill-color: #fff;
-    color: inherit;
+    forced-color-adjust: none;
+}
+
+.switch-button {
+    background: transparent;
+    border: none;
+    color: #4f46e5;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    margin-left: 6px;
+}
+
+.switch-button:hover,
+.switch-button:focus-visible {
+    text-decoration: underline;
+    outline: none;
 }
 
 .expense-actions {

@@ -134,12 +134,12 @@ function App() {
                 <main className="main-content">
                   <div className="summary-container">
 
-                      <section className="total-expenses">
+                      <section className="summary-card total-expenses">
                           <h2>Total Expenses</h2>
                           <p>₹{totalExpenses}</p>
                       </section>
 
-                      <section className="expense-count">
+                      <section className="summary-card expense-count">
                           <h2>Total Transactions</h2>
                           <p>{expenses.length}</p>
                       </section>
