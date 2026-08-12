@@ -134,10 +134,23 @@ body {
     border: 1px solid #ccc;
     border-radius: 6px;
     font-size: 15px;
+    background-color: #fff;
+    color: #222;
     box-sizing: border-box;
 }
 
-.form-group input:focus {
+.login-form input,
+.register-form input,
+.edit-form input,
+.form-group input {
+    background-color: #fff;
+    color: #222;
+}
+
+.form-group input:focus,
+.login-form input:focus,
+.register-form input:focus,
+.edit-form input:focus {
     outline: none;
     border-color: #4f46e5;
 }
