@@ -211,33 +211,36 @@ body {
 }
 
 .summary-card {
-    background-color: var(--card-surface);
-    border: 1px solid var(--border);
+    background-color: #fff !important;
+    border: 1px solid #d1d5db;
     border-radius: 16px;
     padding: 22px;
     min-height: 120px;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    color: var(--text);
+    color: #111827 !important;
 }
 
 .summary-card h2 {
     margin: 0 0 8px;
-    color: var(--text);
+    color: #111827 !important;
     font-size: 16px;
+    font-weight: 700;
+    -webkit-text-fill-color: #111827 !important;
 }
 
 .summary-card p {
     margin: 0;
     font-size: 2rem;
-    font-weight: 700;
-    color: var(--text);
+    font-weight: 800;
+    color: #111827 !important;
+    -webkit-text-fill-color: #111827 !important;
 }
 
 .total-expenses p,
 .expense-count p {
-    color: var(--text);
+    color: #111827;
 }
 
 .expense-card {
